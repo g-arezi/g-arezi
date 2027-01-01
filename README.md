@@ -47,11 +47,27 @@ Atuo como **freelancer** desenvolvendo sistemas web completos: do banco de dados
 
 ## 🗂️ Projetos em destaque
 
-| Projeto | Descrição |
-|---|---|
-| 🚚 **[Brasil Logística](https://github.com/g-arezi/brasil-logistica)** | Plataforma que conecta empresas, transportadoras, agenciadores e motoristas de todo o Brasil para negociação e gestão de fretes. |
-| 🛡️ **EngenhaRiov3** | Sistema de gestão de projetos, em evolução da versão 2, com a estrutura reescrita em PHP. |
-| 🎫 **[HelpDeskv4](https://github.com/g-arezi/HelpDeskv4)** | Sistema de suporte técnico em PHP puro com arquitetura MVC, armazenamento em JSON, chat, tema claro/escuro e layout responsivo para celular. |
+| Projeto | Descrição | Stack |
+|---|---|---|
+| 🚚 **[Brasil Logística](https://github.com/g-arezi/brasil-logistica)** ([site](https://connectfrete.com)) | Conecta empresas, transportadoras, agenciadores e motoristas para negociação e gestão de fretes. | PHP, Laravel |
+| 📦 **[Cadê Meu Pacote](https://github.com/g-arezi/Cade-meu-pacote)** ([site](https://cade-meu-pacote.vercel.app)) | Rastreamento unificado de encomendas, com mais de 20 provedores nacionais e internacionais. | TypeScript, Next.js |
+| 🛒 **[Bot de estoque para Discord](https://github.com/g-arezi/Controle-de-estoque-discord)** | Gestão e venda de produtos digitais e físicos direto no Discord. | TypeScript, discord.js, Prisma, Docker |
+| 🎫 **[HelpDesk v4](https://github.com/g-arezi/HelpDeskv4)** | Suporte técnico com chamados, chat, tema claro/escuro e layout responsivo. | PHP (MVC), JSON |
+| 🏗️ **[Engenha Rio](https://github.com/g-arezi/Engenha-riov2)** | Sistema de gestão de projetos de engenharia. | PHP |
+
+<details>
+<summary><b>Outros projetos</b></summary>
+<br>
+
+| Projeto | Descrição | Stack |
+|---|---|---|
+| 🏝️ **[New Island](https://github.com/g-arezi/New-Island-LP)** ([site](https://newisland.vercel.app)) | Landing page de servidor de Rust, em PT, EN e ES. | HTML, CSS, JavaScript |
+| 🎮 **[Plugins Rust Legacy](https://github.com/g-arezi/RustLegacy---Plugins-C-)** | Plugins para servidores de jogo, com integração ao Discord. | C#, Oxide/uMod |
+| 💬 **[ChatBot](https://github.com/g-arezi/ChatBot)** | Autoatendimento e agendamento pelo WhatsApp. | Node.js, Express |
+| 🔊 **[Volume Control](https://github.com/g-arezi/volume-control-extension)** | Extensão para controlar o volume de cada aba. | JavaScript |
+| 🎡 **[Roleta](https://github.com/g-arezi/Roleta)** ([site](https://roleta-coral.vercel.app)) | Roleta de sorteio configurável. | HTML, CSS, JavaScript |
+
+</details>
 
 Mais trabalhos no meu **[portfólio](https://gabriel-arezi.vercel.app/)**.
 
@@ -68,6 +84,7 @@ Mais trabalhos no meu **[portfólio](https://gabriel-arezi.vercel.app/)**.
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 ![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 
 **Frameworks e ferramentas**
 
@@ -76,6 +93,8 @@ Mais trabalhos no meu **[portfólio](https://gabriel-arezi.vercel.app/)**.
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/SpringBoot-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
 ![Laravel](https://img.shields.io/badge/Laravel-red?style=for-the-badge&logo=laravel&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white)
 ![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=hibernate&logoColor=white)
 ![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
