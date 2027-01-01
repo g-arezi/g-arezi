@@ -11,6 +11,7 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Conectar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gabriel-arezi)
 [![Discord](https://img.shields.io/badge/Discord-xGsa-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discordapp.com/users/xGsa)
 [![GitHub followers](https://img.shields.io/github/followers/g-arezi?label=Seguidores&style=for-the-badge&logo=github&color=181717)](https://github.com/g-arezi)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-Chamar-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://api.whatsapp.com/send/?phone=5527992231145&text=Ol%C3%A1%2C+Gabriel+gostaria+de+saber+mais+sobre+seus+servi%C3%A7os%21&type=phone_number&app_absent=0)
 
 📍 Cariacica, ES · Brasil · 🌐 Atendimento remoto para todo o país
 
