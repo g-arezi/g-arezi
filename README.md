@@ -136,8 +136,8 @@ Mais trabalhos no meu **[portfólio](https://gabriel-arezi.vercel.app/)**.
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=g-arezi&show_icons=true&theme=tokyonight&hide_border=true" height="170" alt="Estatísticas do GitHub"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=g-arezi&layout=compact&theme=tokyonight&hide_border=true" height="170" alt="Linguagens mais usadas"/>
+<img src="https://raw.githubusercontent.com/g-arezi/g-arezi/output/stats.svg" height="170" alt="Estatísticas do GitHub"/>
+<img src="https://raw.githubusercontent.com/g-arezi/g-arezi/output/top-langs.svg" height="170" alt="Linguagens mais usadas"/>
 
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=g-arezi&theme=tokyonight&hide_border=true" height="170" alt="Streak do GitHub"/>
 
